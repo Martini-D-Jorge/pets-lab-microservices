@@ -1,0 +1,25 @@
+# Java
+target/
+*.class
+
+# Maven
+.mvn/
+
+# Node
+node_modules/
+
+# Angular build
+dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Environment
+.env
